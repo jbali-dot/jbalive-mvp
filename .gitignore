@@ -29,3 +29,6 @@ client/.env
 # Vite caches
 client/.vite
 client/.vite-temp
+
+server/.env
+client/.env
