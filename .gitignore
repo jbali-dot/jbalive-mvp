@@ -15,3 +15,17 @@ client/.env
 # Vite caches
 client/.vite
 client/.vite-temp
+
+# Node
+node_modules
+
+# Builds
+client/dist
+
+# Env files (secrets)
+server/.env
+client/.env
+
+# Vite caches
+client/.vite
+client/.vite-temp
